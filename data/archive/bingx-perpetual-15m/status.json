@@ -1,26 +1,26 @@
 {
   "source": "BingX public USDT perpetual",
   "tf": "15m",
-  "last_run_utc": "2026-11-30T08:15:00+00:00",
+  "last_run_utc": "2026-12-01T01:45:00+00:00",
   "completed": true,
   "symbols": {
     "BTC-USDT": {
-      "new": 39,
-      "last_close_utc": "2026-11-30T08:15:00+00:00",
-      "total_fetched": 39,
-      "start": "2026-11-29T22:30:00+00:00"
+      "new": 70,
+      "last_close_utc": "2026-12-01T01:45:00+00:00",
+      "total_fetched": 70,
+      "start": "2026-11-30T08:15:00+00:00"
     },
     "ETH-USDT": {
-      "new": 39,
-      "last_close_utc": "2026-11-30T08:15:00+00:00",
-      "total_fetched": 39,
-      "start": "2026-11-29T22:30:00+00:00"
+      "new": 70,
+      "last_close_utc": "2026-12-01T01:45:00+00:00",
+      "total_fetched": 70,
+      "start": "2026-11-30T08:15:00+00:00"
     },
     "SOL-USDT": {
-      "new": 39,
-      "last_close_utc": "2026-11-30T08:15:00+00:00",
-      "total_fetched": 39,
-      "start": "2026-11-29T22:30:00+00:00"
+      "new": 70,
+      "last_close_utc": "2026-12-01T01:45:00+00:00",
+      "total_fetched": 70,
+      "start": "2026-11-30T08:15:00+00:00"
     }
   },
   "order_execution": false
