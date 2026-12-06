@@ -1,6 +1,6 @@
 {
   "exchange": "BingX",
-  "checked_at_utc": "2026-12-06T10:36:54.284031+00:00",
+  "checked_at_utc": "2026-12-06T19:24:08.577978+00:00",
   "checks": {
     "klines_15m": {
       "ok": true,
