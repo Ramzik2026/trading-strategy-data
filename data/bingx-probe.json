@@ -1,12 +1,12 @@
 {
   "exchange": "BingX",
-  "checked_at_utc": "2026-12-22T01:39:16.442042+00:00",
+  "checked_at_utc": "2026-12-22T09:13:09.309353+00:00",
   "checks": {
     "klines_15m": {
-      "ok": true,
-      "code": 0,
-      "msg": "",
-      "items": 3
+      "ok": false,
+      "code": 100410,
+      "msg": "Too many requests, please retry later",
+      "items": null
     },
     "klines_1h": {
       "ok": true,
@@ -33,5 +33,5 @@
       "items": 2
     }
   },
-  "status": "complete"
+  "status": "partial"
 }
