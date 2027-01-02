@@ -13,3 +13,15 @@ To run manually: GitHub → Actions → Bybit public market snapshot → Run wor
 To inspect latest: https://raw.githubusercontent.com/Ramzik2026/trading-strategy-data/main/data/latest.json
 
 The ChatGPT hourly automation must independently fetch and validate this URL; publishing here does not guarantee the ChatGPT environment can read it.
+
+## BingX archive
+
+The repository also contains BingX public market-data probes and a 15-minute candle archive for BTC, ETH and SOL USDT perpetual markets. See `scripts/`, `data/archive/` and the GitHub Actions workflows. Sources can fail or provide partial data; check the status records before drawing conclusions.
+
+## Maintenance and contributions
+
+Maintained by [Ramzik2026](https://github.com/Ramzik2026). Bug reports about data ingestion, timestamps, coverage and reproducibility are welcome. Never include API credentials or personal information.
+
+## License
+
+Original collectors, research code, tests and documentation are MIT-licensed. Third-party market data under `data/` is not relicensed by this project and remains subject to its source terms. No financial or investment advice.
